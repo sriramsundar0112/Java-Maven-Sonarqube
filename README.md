@@ -1,5 +1,5 @@
 
-# SonarQube Java Lab (Maven)
+# SonarQube Java Lab Project :(Maven)
 
 A deliberately small Java project with **bugs**, **code smells**, **security hotspots**, and **tests** so you can learn SonarQube/SonarCloud end‑to‑end.
 
